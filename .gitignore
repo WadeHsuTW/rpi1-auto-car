@@ -216,3 +216,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# =========================================================================
+# Linux Kernel Build Artifacts (Added by Wade)
+# =========================================================================
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+.hello*
+.*.cmd
+.tmp_versions/
+
